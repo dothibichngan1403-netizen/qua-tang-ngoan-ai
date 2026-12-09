@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Món Quà Tri Ân Dành Tặng Ái Ngoan | Ngân Đỗ</title>
+  <meta name="description" content="Website quà tặng nghệ thuật chuẩn kiến trúc truyền thống dành tặng Ái Ngoan — Hương vị Bánh Quê Miền Tây & Tâm hồn tinh tế." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Thiệp Mở Đầu (Welcome Overlay) -->
+  <div id="welcomeOverlay" class="welcome-overlay" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+    <div class="welcome-card">
+      <div class="corner-ornament corner-tl"></div>
+      <div class="corner-ornament corner-tr"></div>
+      <div class="corner-ornament corner-bl"></div>
+      <div class="corner-ornament corner-br"></div>
+
+      <p class="category-label">ẤN PHẨM QUÀ TẶNG NGHỆ THUẬT</p>
+      <div class="welcome-divider"><span>✦</span></div>
+      <h1 id="welcomeTitle" class="welcome-title">Thân Tặng<br /><em>Ái Ngoan</em></h1>
+      <p class="welcome-subtitle">
+        Một không gian ký ức tinh khôi được dệt nên từ hương vị quê hương Vĩnh Long,
+        sự dịu dàng và những khoảnh khắc tỏa sáng của riêng bạn.
+      </p>
+
+      <div class="welcome-cta-wrap">
+        <button id="openGiftBtn" class="btn-gold btn-open-gift" type="button">
+          <span class="btn-icon" aria-hidden="true">✦</span>
+          <span>Chạm Để Mở Món Quà</span>
+        </button>
+      </div>
+
+      <p class="welcome-note">Nhạc nền: <em>Nothing's Gonna Change My Love for You</em></p>
+    </div>
+  </div>
+
+  <!-- Thanh Điều Khiển Tiện Ích & Trợ Năng -->
+  <header class="top-bar" aria-label="Điều hướng và trợ năng">
+    <div class="top-bar-inner">
+      <div class="brand-mark">
+        <span class="brand-seal" aria-hidden="true">✦</span>
+        <span class="brand-text">Ái Ngoan · Ấn Phẩm Lộc</span>
+      </div>
+
+      <nav class="page-dots" aria-label="Chọn trang lộc">
+        <button class="dot-btn active" data-page="0" aria-label="Trang 1: Chào đón">1</button>
+        <button class="dot-btn" data-page="1" aria-label="Trang 2: Dấu ấn">2</button>
+        <button class="dot-btn" data-page="2" aria-label="Trang 3: Đam mê">3</button>
+        <button class="dot-btn" data-page="3" aria-label="Trang 4: Khoảnh khắc">4</button>
+        <button class="dot-btn" data-page="4" aria-label="Trang 5: Lời chúc">5</button>
+        <button class="dot-btn" data-page="5" aria-label="Trang 6: Kết nối">6</button>
+      </nav>
+
+      <div class="utility-controls">
+        <div class="font-controls" role="group" aria-label="Điều chỉnh cỡ chữ">
+          <button id="fontDecrease" class="util-btn" type="button" title="Giảm cỡ chữ" aria-label="Giảm cỡ chữ">A-</button>
+          <button id="fontIncrease" class="util-btn" type="button" title="Tăng cỡ chữ" aria-label="Tăng cỡ chữ">A+</button>
+        </div>
+        <button id="musicToggle" class="util-btn music-btn" type="button" aria-pressed="false" title="Bật / Tắt nhạc nền">
+          <span class="music-dot" aria-hidden="true"></span>
+          <span id="musicLabel">Nhạc: Tắt</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sân Khấu 6 Trang Lộc (4D Editorial Stage) -->
+  <main id="bookStage" class="book-stage" aria-live="polite">
+    <!-- TRANG 1: CHÀO ĐÓN & CHÂN DUNG TỎA SÁNG (Cân bằng đối xứng) -->
+    <section class="gift-page active" data-page-index="0" aria-label="Trang 1: Chào Đón & Chân Dung Tỏa Sáng">
+      <div class="editorial-grid page-symmetrical">
+        <div class="col-span-12 page-header-center">
+          <p class="category-label">TRANG 01 / 06 · CHÀO ĐÓN &amp; CHÂN DUNG TỎA SÁNG</p>
+          <h2 class="display-h1">Ái Ngoan</h2>
+          <p class="hero-epithet">Người giữ hồn Bánh Quê Truyền Thống Miền Tây · Digital Creator</p>
+        </div>
+
+        <div class="col-span-12 hero-showcase">
+          <div class="cover-frame">
+            <img src="assets/images/cover.jpg" alt="Ảnh bìa trang cá nhân của Ái Ngoan" class="cover-img" />
+            <div class="cover-scrim"></div>
+          </div>
+
+          <div class="avatar-medallion-wrap">
+            <div class="avatar-medallion">
+              <img src="assets/images/avatar.jpg" alt="Chân dung Ái Ngoan" class="avatar-img" />
+            </div>
+          </div>
+        </div>
+
+        <div class="col-span-12 intro-statement">
+          <blockquote class="pull-quote pull-quote-center">
+            “Giữa nhịp sống hối hả của Sài Gòn, vẫn có một góc bếp thơm nồng hương nếp mới,
+            nước cốt dừa béo ngậy và tấm lòng chân chất của người con gái Vĩnh Long.”
+          </blockquote>
+          <p class="body-copy body-center">
+            Chào đón <strong>Ái Ngoan</strong> bước vào cuốn lưu bút nghệ thuật dành riêng cho bạn —
+            nơi lưu giữ những giá trị mộc mạc, sự tận tâm với từng mẻ bánh quê truyền thống
+            và nguồn năng lượng an lành lan tỏa đến hơn 2.400 người yêu mến mỗi ngày.
+          </p>
+          <div class="cta-center">
+            <button class="btn-emerald next-page-trigger" type="button">
+              <span>Khám Phá Hành Trình</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG 2: DẤU ẤN & HÀNH TRÌNH SỐNG (Cân bằng bất đối xứng: Ảnh Trái - Chữ Phải) -->
+    <section class="gift-page" data-page-index="1" aria-label="Trang 2: Dấu Ấn & Hành Trình Sống">
+      <div class="editorial-grid page-asymmetric">
+        <div class="col-visual col-left">
+          <div class="art-frame golden-portrait">
+            <div class="corner-ornament corner-tl"></div>
+            <div class="corner-ornament corner-br"></div>
+            <img src="assets/images/moment-01.jpg" alt="Dấu ấn hành trình của Ái Ngoan" loading="lazy" />
+          </div>
+          <p class="frame-caption">Nét chân phương từ quê hương Vĩnh Long theo bước chân lập nghiệp</p>
+        </div>
+
+        <div class="col-content col-right">
+          <p class="category-label">TRANG 02 / 06 · DẤU ẤN &amp; HÀNH TRÌNH SỐNG</p>
+          <h2 class="display-h2">Từ Mảnh Đất Vĩnh Long Đến Nhịp Sống Sài Thành</h2>
+
+          <blockquote class="pull-quote">
+            “Đi qua những năm tháng thanh xuân dưới mái trường THPT Mang Thít, hành trang quý giá nhất
+            chính là sự chịu thương chịu khó và chữ Tín trong từng việc mình làm.”
+          </blockquote>
+
+          <div class="info-pills">
+            <div class="info-pill">
+              <span class="pill-label">Quê hương</span>
+              <span class="pill-value">Vĩnh Long — Miền Tây Sông Nước</span>
+            </div>
+            <div class="info-pill">
+              <span class="pill-label">Nơi sinh sống</span>
+              <span class="pill-value">TP. Hồ Chí Minh, Việt Nam</span>
+            </div>
+            <div class="info-pill">
+              <span class="pill-label">Học vấn</span>
+              <span class="pill-value">Trường THPT Mang Thít</span>
+            </div>
+            <div class="info-pill">
+              <span class="pill-label">Sự nghiệp</span>
+              <span class="pill-value">Chuyên Sỉ &amp; Lẻ Bánh Quê Truyền Thống Miền Tây</span>
+            </div>
+          </div>
+
+          <p class="body-copy">
+            Không chỉ là một <strong>Digital Creator</strong> năng động, Ái Ngoan còn là cầu nối đưa hương vị
+            Bánh Tét nếp xào nước cốt dừa, Bánh Ú Tro, Bánh Kẹp hành mè, Bánh Quặn, Bánh Chuối từ quê nhà
+            lên phố thị — tỉ mỉ từ khâu chọn nguyên liệu đến từng chuyến giao tận tay khách hàng.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG 3: ĐAM MÊ & SỞ THÍCH (Cân bằng bất đối xứng: Chữ Trái - Ảnh Phải) -->
+    <section class="gift-page" data-page-index="2" aria-label="Trang 3: Đam Mê & Sở Thích">
+      <div class="editorial-grid page-asymmetric reverse-layout">
+        <div class="col-content col-left">
+          <p class="category-label">TRANG 03 / 06 · ĐAM MÊ &amp; SỞ THÍCH</p>
+          <h2 class="display-h2">Hương Bánh Quê &amp; Những Khoảng Lặng An Nhiên</h2>
+
+          <blockquote class="pull-quote">
+            “Mỗi chiếc bánh ngon không chỉ làm từ nếp dẻo, dừa thơm, mà còn được gói ghém bằng
+            niềm vui lao động và sự trân trọng dành cho từng vị khách thân quen.”
+          </blockquote>
+
+          <p class="body-copy">
+            Bên cạnh niềm đam mê giữ gìn ẩm thực truyền thống miền Tây, Ái Ngoan luôn dành thời gian
+            nuôi dưỡng đời sống tinh thần sâu sắc: lắng nghe những triết lý sống an lạc, chiêm nghiệm về
+            tình cảm gia đình, thưởng thức giai điệu nhẹ nhàng và chia sẻ năng lượng tích cực mỗi ngày.
+          </p>
+
+          <ul class="refined-list">
+            <li><strong>Ẩm thực tâm huyết:</strong> Bánh Tét nước cốt dừa, Bánh Ú Tro, Bánh Kẹp giòn tan chuẩn vị quê.</li>
+            <li><strong>Tâm hồn chiêm nghiệm:</strong> Yêu thích sự thấu hiểu, bình an nội tâm và gắn kết gia đình.</li>
+            <li><strong>Kết nối chân thành:</strong> Trân quý từng lời hỏi thăm, từng đơn bánh gửi trao yêu thương.</li>
+          </ul>
+        </div>
+
+        <div class="col-visual col-right">
+          <div class="art-frame golden-portrait">
+            <div class="corner-ornament corner-tl"></div>
+            <div class="corner-ornament corner-br"></div>
+            <img src="assets/images/moment-02.jpg" alt="Đam mê bánh quê và phong cách sống của Ái Ngoan" loading="lazy" />
+          </div>
+          <p class="frame-caption">Sự chỉn chu và niềm vui lan tỏa trong từng khoảnh khắc đời thường</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG 4: NHỮNG KHOẢNH KHẮC ĐÁNG NHỚ (Phòng trưng bày 9 ảnh + Lightbox) -->
+    <section class="gift-page" data-page-index="3" aria-label="Trang 4: Những Khoảnh Khắc Đáng Nhớ">
+      <div class="editorial-grid page-gallery">
+        <div class="col-span-12 gallery-header">
+          <div class="gallery-header-text">
+            <p class="category-label">TRANG 04 / 06 · NHỮNG KHOẢNH KHẮC ĐÁNG NHỚ</p>
+            <h2 class="display-h2">Phòng Trưng Bày Kỷ Niệm</h2>
+          </div>
+          <p class="gallery-hint">Chạm vào từng khung ảnh để chiêm ngưỡng trọn vẹn kích thước lớn</p>
+        </div>
+
+        <div class="col-span-12 gallery-grid" id="galleryGrid">
+          <figure class="gallery-card" data-caption="Hương vị quê hương mộc mạc, đậm đà nghĩa tình Miền Tây">
+            <img src="assets/images/moment-01.jpg" alt="Khoảnh khắc kỷ niệm 1 của Ái Ngoan" loading="lazy" />
+          </figure>
+          <figure class="gallery-card" data-caption="Tâm huyết trong từng mẻ bánh ngon gửi đến khách hàng">
+            <img src="assets/images/moment-02.jpg" alt="Khoảnh khắc kỷ niệm 2 của Ái Ngoan" loading="lazy" />
+          </figure>
+          <figure class="gallery-card" data-caption="Sắc màu bình dị mà ấm áp của những ngày bận rộn">
+            <img src="assets/images/moment-03.jpg" alt="Khoảnh khắc kỷ niệm 3 của Ái Ngoan" loading="lazy" />
+          </figure>
+          <figure class="gallery-card" data-caption="Nụ cười và niềm vui khi bánh mới vừa cập bến Sài Gòn">
+            <img src="assets/images/moment-04.jpg" alt="Khoảnh khắc kỷ niệm 4 của Ái Ngoan" loading="lazy" />
+          </figure>
+          <figure class="gallery-card" data-caption="Những món quà quê gói trọn tấm lòng người làm bánh">
+            <img src="assets/images/moment-05.jpg" alt="Khoảnh khắc kỷ niệm 5 của Ái Ngoan" loading="lazy" />
+          </figure>
+          <figure class="gallery-card" data-caption="Dấu ấn riêng biệt từ nguyên liệu tự nhiên, thơm ngon">
+            <img src="assets/images/moment-06.jpg" alt="Khoảnh khắc kỷ niệm 6 của Ái Ngoan" loading="lazy" />
+          </figure>
+          <figure class="gallery-card" data-caption="Gắn kết yêu thương qua từng chuyến giao bánh mỗi tuần">
+            <img src="assets/images/moment-07.jpg" alt="Khoảnh khắc kỷ niệm 7 của Ái Ngoan" loading="lazy" />
+          </figure>
+          <figure class="gallery-card" data-caption="Khoảnh khắc rạng rỡ và tràn đầy năng lượng tích cực">
+            <img src="assets/images/moment-08.jpg" alt="Khoảnh khắc kỷ niệm 8 của Ái Ngoan" loading="lazy" />
+          </figure>
+          <figure class="gallery-card" data-caption="Lưu giữ nét đẹp giản dị, chân thành và bền bỉ">
+            <img src="assets/images/moment-09.jpg" alt="Khoảnh khắc kỷ niệm 9 của Ái Ngoan" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG 5: LỜI CHÚC TRI ÂN CHÂN THÀNH (Cân bằng bất đối xứng: Ảnh Trái - Chữ Phải) -->
+    <section class="gift-page" data-page-index="4" aria-label="Trang 5: Lời Chúc Tri Ân Chân Thành">
+      <div class="editorial-grid page-asymmetric">
+        <div class="col-visual col-left">
+          <div class="art-frame golden-portrait">
+            <div class="corner-ornament corner-tl"></div>
+            <div class="corner-ornament corner-br"></div>
+            <img src="assets/images/moment-08.jpg" alt="Lời chúc tri ân gửi Ái Ngoan" loading="lazy" />
+          </div>
+          <p class="frame-caption">Thân gửi Ái Ngoan — Nụ cười an nhiên và vạn điều tốt đẹp</p>
+        </div>
+
+        <div class="col-content col-right">
+          <p class="category-label">TRANG 05 / 06 · LỜI CHÚC TRI ÂN CHÂN THÀNH</p>
+          <h2 class="display-h2">Gửi Ái Ngoan Thân Mến</h2>
+
+          <div class="poem-card">
+            <p class="poem-line">Hương quê Vĩnh Long theo bước chân thành phố,</p>
+            <p class="poem-line">Mỗi chiếc bánh thơm gói trọn tấm lòng son.</p>
+            <p class="poem-line">Chúc Ái Ngoan luôn rạng rỡ, vuông tròn,</p>
+            <p class="poem-line">Tâm bình an, lộc tài luôn rộng mở.</p>
+            <p class="poem-line">Đường phía trước ngập tràn hoa và nắng,</p>
+            <p class="poem-line">Vững niềm tin, hạnh phúc mãi đong đầy.</p>
+          </div>
+
+          <p class="body-copy">
+            Cảm ơn <strong>Ái Ngoan</strong> vì sự chân thành, chăm chỉ và nguồn năng lượng tích cực
+            mà bạn luôn mang lại cho mọi người xung quanh. Chúc bạn luôn dồi dào sức khỏe,
+            công việc kinh doanh bánh quê ngày càng phát đạt, khách hàng thương mến và gia đình luôn ấm êm.
+          </p>
+
+          <p class="signature-line">— Thân tặng từ <strong>Ngân Đỗ</strong> —</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG 6: KẾT NỐI FACEBOOK & LỜI HẸN (Cân bằng đối xứng) -->
+    <section class="gift-page" data-page-index="5" aria-label="Trang 6: Kết Nối Facebook & Lời Hẹn">
+      <div class="editorial-grid page-symmetrical">
+        <div class="col-span-12 closing-card">
+          <div class="corner-ornament corner-tl"></div>
+          <div class="corner-ornament corner-tr"></div>
+          <div class="corner-ornament corner-bl"></div>
+          <div class="corner-ornament corner-br"></div>
+
+          <p class="category-label">TRANG 06 / 06 · KẾT NỐI FACEBOOK &amp; LỜI HẸN</p>
+          <h2 class="display-h1 closing-title">Giữ Mãi Duyên Lành</h2>
+
+          <div class="closing-avatar-ring">
+            <img src="assets/images/avatar.jpg" alt="Ái Ngoan" />
+          </div>
+
+          <blockquote class="pull-quote pull-quote-center">
+            “Mỗi cuộc gặp gỡ đều là một nhân duyên đẹp. Hẹn đồng hành cùng Ái Ngoan
+            trên thật nhiều chặng đường rực rỡ phía trước.”
+          </blockquote>
+
+          <div class="closing-actions">
+            <a href="https://www.facebook.com/ngoan.ai.96" target="_blank" rel="noopener" class="btn-gold btn-fb-connect">
+              <span>Kết nối Facebook Chính Chủ</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <button id="replayGiftBtn" class="btn-outline-emerald" type="button">
+              <span>↺ Xem Lại Từ Trang Đầu</span>
+            </button>
+          </div>
+
+          <div class="closing-footer-highlight">
+            <p class="exact-gift-message">Quà tặng dành cho Bạn - Ngân Đỗ - 0902.65.2225</p>
+            <div class="quick-contact-row">
+              <a href="https://zalo.me/0902652225" target="_blank" rel="noopener" class="btn-zalo">
+                Nhắn Zalo Ngân Đỗ
+              </a>
+              <button class="btn-copy-phone" type="button" data-phone="0902.65.2225">
+                Sao chép SĐT: 0902.65.2225
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Điều Hướng Chuyển Trang Trước / Sau -->
+  <div class="page-nav-bar" aria-label="Điều hướng trang">
+    <button id="prevPageBtn" class="nav-arrow-btn" type="button" disabled aria-label="Trang trước">
+      <span aria-hidden="true">←</span>
+      <span>Trang Trước</span>
+    </button>
+    <span id="pageIndicator" class="page-indicator">Trang 1 / 6</span>
+    <button id="nextPageBtn" class="nav-arrow-btn" type="button" aria-label="Trang tiếp theo">
+      <span>Trang Tiếp</span>
+      <span aria-hidden="true">→</span>
+    </button>
+  </div>
+
+  <!-- Chân Trang Toàn Cục (Global Footer) -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-message">Quà tặng dành cho Bạn - Ngân Đỗ - 0902.65.2225</p>
+      <div class="footer-actions">
+        <a href="https://zalo.me/0902652225" target="_blank" rel="noopener" class="footer-link">Mở Zalo</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <button class="footer-copy-btn btn-copy-phone" type="button" data-phone="0902.65.2225">
+          Sao chép 0902.65.2225
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Xem Ảnh Lớn -->
+  <div id="lightboxModal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Xem ảnh kích thước lớn" hidden>
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Đóng ảnh">✕</button>
+    <button id="lightboxPrev" class="lightbox-nav lightbox-prev" type="button" aria-label="Ảnh trước">‹</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+    <button id="lightboxNext" class="lightbox-nav lightbox-next" type="button" aria-label="Ảnh tiếp theo">›</button>
+  </div>
+
+  <!-- Thông Báo Toast -->
+  <div id="toastNotice" class="toast-notice" role="status" aria-live="polite"></div>
+
+  <!-- Trình Phát Nhạc Nền -->
+  <audio id="bgMusic" preload="auto" loop>
+    <source src="assets/audio/nothings-gonna-change-my-love-for-you.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
